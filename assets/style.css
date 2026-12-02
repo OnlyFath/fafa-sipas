@@ -1,0 +1,16 @@
+body { font-family: Arial, sans-serif; margin: 20px; color: #222; }
+.kotak { max-width: 900px; margin: auto; border: 1px solid #c8c6b8; border-radius: 8px; }
+.menu { padding: 10px 16px; border-bottom: 1px solid #ddd; }
+.menu a { color: #555; text-decoration: none; margin-right: 16px; }
+.isi { padding: 16px; }
+.login { max-width: 340px; margin-top: 60px; padding: 20px; }
+.login h2 { text-align: center; }
+.login input { width: 100%; box-sizing: border-box; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px; text-align: left; border-bottom: 1px solid #ddd; }
+th { color: #555; font-weight: normal; }
+input, select, textarea { padding: 7px; border: 1px solid #c8c6b8; border-radius: 6px; margin-bottom: 8px; }
+button, .tombol { background: #e3eefa; border: 2px solid #2f7de1; border-radius: 6px; padding: 7px 14px; color: #000; font-weight: bold; font-size: 13px; cursor: pointer; text-decoration: none; }
+.error { color: red; }
+
+.inline { display: inline; }
